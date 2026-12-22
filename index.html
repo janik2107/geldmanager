@@ -63,6 +63,9 @@
  <p class="gh" id="ckListHead">Zeiten</p><p class="foot" id="ckMonthTot" style="text-align:left;margin-top:-2px"></p>
  <div id="ckList"></div>
  <div class="row"><button id="ckCsv" class="tinted">CSV (Monat)</button><button id="ckShare" class="tinted">Teilen / Kopieren</button></div>
+ <p class="gh">Export Excel / PDF</p>
+ <div id="ckExport" class="group ckexport"></div>
+ <p class="foot" style="text-align:left;margin-top:-4px">Pro Person die Zeiten des oben gewählten Monats als Excel oder PDF. CSV und Teilen bleiben für die gerade gewählte Person.</p>
  <p class="gh">Personen Stempeluhr</p><div class="group pad"><div id="ckPersons" class="chips"></div>
  <div class="row"><input id="ckNewP" placeholder="Neue Person"><button id="ckAddP" class="tinted">Hinzufügen</button></div></div>
  <p class="gh">Stundenlohn (€ / Std.)</p><div id="ckWages" class="group"></div>
@@ -88,4 +91,5 @@
 <div id="toast" hidden></div>
 <script src="vendor/tesseract.min.js" defer></script>
 <script src="app.js" defer></script>
-<script src="clock.js" defer></script></body></html>
+<script src="clock.js" defer></script>
+<script src="export.js" defer></script></body></html>
