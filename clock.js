@@ -64,6 +64,7 @@ function renderClock(){const el=$('#tab-clock');if(!el)return;const c=ensureCloc
   <div class="end"><div class="ck-endb"><div class="b">${fmtH(minOf(e))} h</div><div class="cklist-earn">${fmtEarn(minOf(e),p)}</div></div>${e.running?'':'<div class="s chevs">›</div>'}</div></li>`).join('')}</ul></section>`}).join(''):`<div class="group"><div class="empty">Keine Zeiten in diesem Monat</div></div>`;
  $('#ckPersons').innerHTML=c.people.map(q=>`<span class="chip">${esc(q)}<button data-ckren="${esc(q)}" aria-label="umbenennen">✎</button><button data-ckdel="${esc(q)}" aria-label="entfernen">✕</button></span>`).join('');
  const wg=$('#ckWages');if(wg)wg.innerHTML=c.people.map(q=>`<label class="cell">${esc(q)}<input data-wage="${esc(q)}" inputmode="decimal" placeholder="15,00" value="${String(wageOf(q).toFixed(2)).replace('.',',')}"><small>Verdienst = Std. × Lohn</small></label>`).join('')||'<div class="empty">Keine Personen</div>';
+ if(window.renderClockExport)window.renderClockExport();
  schedTick()}
 function tickClock(){const c=ensureClock(),r=clockPerson&&c.running[clockPerson];const t=$('#ckTimer');if(t)t.textContent=r?fmtHMS(runNetMs(r)):'0:00:00'}
 let ckTimer=null;function schedTick(){const any=Object.keys(ensureClock().running).length>0;clearInterval(ckTimer);ckTimer=null;

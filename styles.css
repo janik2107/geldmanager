@@ -116,3 +116,10 @@ li.ck{cursor:pointer}li.ck .b{color:var(--text)}li.run .b{color:var(--accent2)}.
 .ph .pn{font-size:15px;font-weight:600;letter-spacing:-.1px;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .ph .ps{margin-left:auto;padding-left:8px;font-size:13px;color:var(--sec);white-space:nowrap;font-variant-numeric:tabular-nums}
 .ph .ps b{color:var(--text);font-weight:600}
+
+/* gm-v18: Stempeluhr Excel/PDF je Person */
+.ckexport{padding:4px 0}
+.ckexprow{display:flex;align-items:center;gap:8px;padding:10px 12px;position:relative}
+.ckexprow+.ckexprow::before{content:"";position:absolute;top:0;left:12px;right:0;border-top:.5px solid var(--sep)}
+.ckexpname{flex:1;min-width:0;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ckexprow button{flex:0 0 auto;min-width:76px;padding:10px 12px}
